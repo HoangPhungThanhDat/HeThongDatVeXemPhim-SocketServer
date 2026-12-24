@@ -1,0 +1,20 @@
+{
+  "name": "socket-server",
+  "version": "1.0.0",
+  "description": "Socket.IO realtime server for movie booking system",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "dotenv": "^18.0.10",
+    "ioredis": "^6.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
