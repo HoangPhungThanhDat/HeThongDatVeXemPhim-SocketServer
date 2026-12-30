@@ -1,4 +1,4 @@
-// Socket-server/src/handlers/orderHandler.js
+
 
 module.exports = (socket) => {
   // 🔥 Staff join room để nhận thông báo đơn mới
@@ -9,6 +9,16 @@ module.exports = (socket) => {
 
   socket.on('leave:staff-orders', () => {
     socket.leave('staff:orders');
+  });
+
+  // 🔥 Admin join room để nhận thông báo đơn mới
+  socket.on('join:admin-orders', () => {
+    socket.join('admin:orders');
+    console.log(`   → Admin ${socket.userId} joined admin:orders`);
+  });
+
+  socket.on('leave:admin-orders', () => {
+    socket.leave('admin:orders');
   });
 
   // 🔥 Client join room order cụ thể (để nhận trạng thái thanh toán)
